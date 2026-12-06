@@ -1,8 +1,7 @@
-# EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:21-10-2026
 
 ## AIM
-To create the solid model from given drawing and section the solid model
+TO sketch the given drawing with dimensions using fusion 360 tool.
 
 ## REQUIREMENTS: 
 1. Autodesk fusion 360
@@ -11,38 +10,57 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1.First, open Autodesk Fusion 360 and create a new design. Select Create Sketch from the toolbar and choose the front plane (XZ plane).
+<img width="752" height="467" alt="image" src="https://github.com/user-attachments/assets/a2cbe2f8-a4b2-4302-98fc-0d701cdf4a0d" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+2.Using the Rectangle and Arc tools, I drew the base plate with rounded ends according to the given drawing.
+<img width="601" height="463" alt="image" src="https://github.com/user-attachments/assets/ff90344b-5979-47f2-86ed-68c20142a0dc" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3.I used the Circle tool to draw two holes of 12 mm diameter on both rounded ends of the base plate.
+<img width="740" height="353" alt="image" src="https://github.com/user-attachments/assets/446413c8-37ca-44e1-8b09-69cb17e3a059" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+4.After completing the sketch, I clicked Finish Sketch and used the Extrude command to give the base plate a thickness of 10 mm.
+<img width="750" height="387" alt="image" src="https://github.com/user-attachments/assets/5fcf7754-e0fb-4eb7-aad4-8e89cf6a739b" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+5.Next, I selected the top face of the base plate and created a new sketch to draw a circle of 50 mm diameter at the centre.
+<img width="751" height="387" alt="image" src="https://github.com/user-attachments/assets/2891cb36-384f-4479-86f9-c51f6cc44135" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+6.I finished the sketch and used the Extrude command to raise the circular profile and form the cylindrical portion.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+7.On the top face of the cylinder, I created another sketch and drew a circle of 20 mm diameter for the central hole.
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
+8.I selected Finish Sketch and used Extrude Cut to create the central hole through the cylindrical portion.
+<img width="750" height="462" alt="image" src="https://github.com/user-attachments/assets/9e52ef7d-7c01-4283-8c3d-05c795149ee0" />
 
-7.Use extrude option to convert 3D model from sketch
+9.I created another circle of 30 mm diameter around the central hole to form the counterbore.
 
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
+10.Using Extrude Cut, I removed the material to a depth of 6 mm as given in the drawing.
+<img width="713" height="422" alt="image" src="https://github.com/user-attachments/assets/1f9ed522-bc81-42b7-8926-47621352eea4" />
 
-8.Use revolve option to convert 2D to 3D.
+11.I selected the side face of the cylindrical portion and created a small circle of 6 mm diameter at the required position.
 
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+12.I used the Cut command to make the small hole on the side of the cylindrical bodyand i extent the cut to the other side.<img width="427" height="248" alt="image" src="https://github.com/user-attachments/assets/5d6b7067-240d-4753-bfe3-d2f2fa2fb246" />
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+13.After completing all the features, I checked the model and made sure that the two mounting holes, central hole and counterbore were properly formed.
 
-## OUTPUT:
+14.Then I went to Design → Drawing → From Design and selected the required drawing sheet and orientation.
+<img width="316" height="502" alt="image" src="https://github.com/user-attachments/assets/fd45f4d1-e542-4044-887e-456352e8a204" />
 
-## RESULT:
+15.Finally, I placed the front, top, side and isometric views using the Base View and Projected View tools. I added the required dimensions and saved the drawing.
+<img width="212" height="253" alt="image" src="https://github.com/user-attachments/assets/48e3dcec-5003-4ed1-b164-7489f8ba5af6" />
 
-Thus, the cut section for solid model is created.
+### INPUT:
+<img width="818" height="438" alt="image" src="https://github.com/user-attachments/assets/2f7d0a6b-7e04-4027-87ed-647f174264cf" />
+
+### SKETCH:
+<img width="740" height="440" alt="image" src="https://github.com/user-attachments/assets/b5292aae-3f36-4ff9-890e-a67670181b6b" />
+
+### OUTPUT:
+<img width="733" height="407" alt="image" src="https://github.com/user-attachments/assets/3bba745f-3b38-4c00-9260-9d4a4e4a908e" />
+
+### DRAWING SHEET:
+<img width="757" height="501" alt="image" src="https://github.com/user-attachments/assets/3a0b4656-3639-46bb-ba75-66bce84b31cd" />
+
+### RESULT:
+Hence, the given 2D sketch was created with the specified dimensions and its drawing was prepared using the Fusion 360 software.
 
